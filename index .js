@@ -12,7 +12,7 @@ const KEEP_ONLINE_MS = 10 * 1000;
 const AUTO_VIEW_STATUS = true;
 const AUTO_READ_MESSAGES = false;
 const AUTH_DIR = './auth_info';
-const PHONE_NUMBER = '254725327086'; // your number, no +
+const PHONE_NUMBER = '254708795319'; // your number, no +
 
 const FRIENDLY_EMOJIS = ['🎅', '💎', '❤️', '🔥', '✨'];
 // ----------------------------
